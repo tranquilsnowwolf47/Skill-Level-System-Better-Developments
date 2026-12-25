@@ -23,8 +23,18 @@ is_valid_month = False
 # List of keys created through type casting the keys into a list 
 moon_keys = list(moons.keys())
 
+# Displays the list of moons to the user:
+def display_list_of_moons():
+    print("List of months in a year: ")
+    print("-----------------------------------------")
+    for moon in moons:
+        print(f"{moon}")
+    print("-----------------------------------------")
+
+
 # Note: Wrap it in a while loop
 def get_moon():
+    print()
     while True:
         # Get the month from the user 
         try:
@@ -100,6 +110,7 @@ def get_moon():
         except ValueError:
             print("Error- You did not enter a valid input.")
         # Ask the user if they want to try the program again
+        print()
         loop_choice = input("Would you like to try again? (Enter y for yes, anything else to exit the program): ").lower()
         # If the user doesn't choose y, then break the loop and exit the program
         if loop_choice != "y":
@@ -107,7 +118,7 @@ def get_moon():
             break
         # If the user chooses y, then continue the loop
         else:
-            month_input = input("Please enter a month: ").capitalize()
+            pass
 
 
 def debug():
@@ -117,4 +128,5 @@ def debug():
     #print(moon_keys.index())
 
 #debug()
+display_list_of_moons()
 get_moon()
