@@ -55,14 +55,7 @@ while True:
     #-------------------------------------------------------------------------------
     elif menu_choice == 6:
         print()
-
-    # View Moons List
-    # 
-    #-------------------------------------------------------------------------------
-    elif menu_choice == 7:
-        print()
         import MoonProgram
-        
 
     print()
     reprompt = input("Sothis: \"Care to try again? (Enter y for yes or anything else to quit)\": ").lower()
