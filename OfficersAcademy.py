@@ -8,11 +8,10 @@ main_menu_choices = ("View Skill Manual","Skill Grade Calculator","Advanced Dril
                      "Skill Category List","EXP Accmulation Calculator","View Moons List")
 
 while True:
-    print("Sothis: \"Hmph! It seems you've invaded upon my abode once again mortal!" \
-    "How rude!")
+    print("\nSothis: \"Hmph! It seems you've invaded upon my abode once again mortal! How rude!\"")
 
-    print("Officer's Academy Menu:")
-    ("------------------------------------------------------------------------")
+    print("\nOfficer's Academy Menu:")
+    print("------------------------------------------------------------------------")
     for element, choice in enumerate(main_menu_choices, start=1):
         print(f"{element}. {choice}")
 
@@ -21,16 +20,17 @@ while True:
 
     # View the Skill Manual (List of Skills per Skill Category) 
     # 
-    #-------------------------------------------------------------------------------
+    # -------------------------------------------------------------------------------
     if menu_choice == 1:
         print()
-        import Skills.SkillManual
+        import SkillManual
 
     # Skill Grade Calculator (Levels up Skill Category Letter Grades)
     # 
     #-------------------------------------------------------------------------------
     elif menu_choice == 2:
         print()
+        import SkillGradeProgram
 
     # Advanced Drill Calculator 
     # 
